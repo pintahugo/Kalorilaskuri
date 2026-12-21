@@ -1,5 +1,7 @@
 # ⚡ Kalori- ja Makrovahti (PWA)
 
+> Tekijä: [Hugo Pinta](https://pintahugo.github.io/hugo-website/) – kauppatieteiden opiskelija (LUT-yliopisto, strateginen rahoitus). Lisää projekteja: [portfolio](https://pintahugo.github.io/hugo-website/) · [LinkedIn](https://www.linkedin.com/in/hugopinta)
+
 Yksityinen, selainpohjainen fitnesssovellus henkilökohtaiseen ravitsemuksen, aamupainon, makrotavoitteiden ja salitreenien seurantaan.
 
 🔒 **100 % yksityisyys (Zero-Leakage):** Kaikki tiedot (paino, ruoat, sarjat, muistiinpanot) tallentuvat ainoastaan käyttäjän omaan laitteeseen selaimen paikalliseen muistiin (`localStorage`). Sovelluksessa ei ole keskitettyä seurantapalvelinta, joten kenenkään henkilökohtaiset tiedot eivät voi sekoittua tai vuotaa, vaikka sovelluksen linkki jaettaisiin kavereille.
